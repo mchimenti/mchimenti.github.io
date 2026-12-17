@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chimenti Consulting, LLC | Bioinformatics for early-stage biotech &amp; diagnostics</title>
-<meta name="description" content="Senior bioinformatics review for biotech and diagnostics teams using AI-assisted analysis: audits before financing or filings, AI analysis stacks with guardrails, and monthly review retainers.">
+<meta name="description" content="Omics pipelines, analysis and biomarker models for biotech and diagnostics founders, built, run and checked end to end, plus review of AI-assisted analysis.">
 <link rel="canonical" href="https://chimenticonsulting.com/">
 <meta property="og:title" content="Chimenti Consulting, LLC">
-<meta property="og:description" content="Make your team's AI-assisted omics analysis fast and trustworthy.">
+<meta property="og:description" content="Omics pipelines and analysis you can trust, built, run and checked for you.">
 <meta property="og:image" content="img/logo.jpg">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <style>
@@ -69,12 +69,19 @@
   .section-head p{color:var(--muted);font-size:1.08rem}
 
   /* services */
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
   .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
   .card .icon{width:44px;height:44px;border-radius:10px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;margin-bottom:16px}
   .card p{color:var(--muted);margin:0}
   .card ul{margin:14px 0 0;padding-left:18px;color:var(--muted);font-size:.95rem}
   @media (max-width:880px){.cards{grid-template-columns:1fr}}
+  .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .case{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;border-top:4px solid var(--teal)}
+  .case .tag{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .case ul{margin:12px 0 16px;padding-left:18px;color:var(--ink);font-size:.97rem}
+  .case li{margin-bottom:6px}
+  .case .outcome{font-size:.95rem;color:var(--navy);font-weight:600;border-top:1px solid var(--line);padding-top:12px;margin:0}
+  @media (max-width:880px){.cases{grid-template-columns:1fr}}
 
   /* how it works */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
@@ -87,7 +94,7 @@
 
   /* about */
   .about{display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:center}
-  .about img{width:100%;border-radius:var(--radius);box-shadow:0 10px 30px rgba(11,42,91,.12)}
+  .about img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;border-radius:var(--radius);box-shadow:0 10px 30px rgba(11,42,91,.12)}
   .about .creds{color:var(--muted);font-size:.95rem}
   .indep{font-size:.88rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
   @media (max-width:760px){.about{grid-template-columns:1fr}.about img{max-width:220px}}
@@ -117,6 +124,7 @@
     </a>
     <nav>
       <a class="link" href="#services">Services</a>
+      <a class="link" href="#work">Work</a>
       <a class="link" href="#how">How it works</a>
       <a class="link" href="#about">About</a>
       <a class="btn sm book" href="#book">Book a call</a>
@@ -129,9 +137,9 @@
   <div class="hero">
     <div class="wrap">
       <div>
-        <div class="eyebrow">Bioinformatics for early-stage biotech &amp; diagnostics</div>
-        <h1>Make your team&rsquo;s AI-assisted analysis fast and trustworthy.</h1>
-        <p class="lede">AI tools make omics analysis fast. They don't tell you when it's wrong. I catch the batch effect mistaken for biology, the leakage in the model and the wrong statistical test before an investor's reviewer, a grant panel or the FDA does.</p>
+        <div class="eyebrow">For biotech &amp; diagnostics founders</div>
+        <h1>Your omics data, analyzed end to end and built to hold up.</h1>
+        <p class="lede">AI tools can write a pipeline. Someone still has to build it right, run it, QC it, organize the metadata and know when a result is wrong. I do that for founders who don't have the time or the team, and I review the analyses your team runs with AI, so results stand up to investors, grant reviewers and regulators.</p>
         <div class="cta-row">
           <a class="btn book" href="#book">Book an intro call</a>
           <span class="note">Free. No obligation.</span>
@@ -144,7 +152,7 @@
   <div class="proof" aria-label="Track record">
     <div class="wrap grid">
       <div class="stat"><b>PhD</b><span>Biophysics, Johns Hopkins</span></div>
-      <div class="stat"><b>Since 2022</b><span>consulting for biotech &amp; diagnostics</span></div>
+      <div class="stat"><b>~10 papers/yr</b><span>from the team I built and lead, mean impact factor ~6</span></div>
       <div class="stat"><b>2</b><span>provisional patents supported by my analysis</span></div>
       <div class="stat"><b>CAP/CLIA</b><span>Testing Director for a clinical NGS panel</span></div>
     </div>
@@ -154,37 +162,77 @@
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow">What I do</div>
-        <h2>Senior judgment on top of fast tools.</h2>
-        <p>AI makes producing an analysis cheap. Knowing whether it would survive scrutiny is the hard part, and it's what I sell.</p>
+        <h2>From raw files to results you can defend.</h2>
+        <p>Hand off the whole job, or bring me in to check and strengthen what your team already has.</p>
       </div>
       <div class="cards">
         <div class="card">
-          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M8 11l2 2 4-4"/></svg></div>
-          <h3>Analysis audit</h3>
-          <p>An independent review of AI-generated analyses before a board meeting, financing or regulatory filing. You get written findings: what holds up, what doesn't, and what to fix.</p>
-          <ul><li>Batch effects vs. biology</li><li>Leakage and overfitting in ML models</li><li>Test choice and multiple testing</li></ul>
+          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+          <h3>End-to-end omics analysis</h3>
+          <p>QC, batch correction, statistics and pathway analysis, finished with figures you can put in front of investors.</p>
+          <ul><li>Bulk RNA-seq, proteomics, metabolomics</li><li>Multi-omics integration</li><li>Pathway analysis, GSEA, kinase activity prediction</li></ul>
         </div>
         <div class="card">
-          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h3>AI analysis stack with guardrails</h3>
-          <p>I set up your team's AI-assisted pipelines with validation built in, so results are fast, reproducible and checkable.</p>
-          <ul><li>Claude Code and agentic workflows</li><li>R/Bioconductor, Python, AWS</li><li>QC gates and team training</li></ul>
+          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+          <h3>Pipelines, data and platforms</h3>
+          <p>Production pipelines in your own cloud, and the data foundation underneath them.</p>
+          <ul><li>AWS HealthOmics and nf-core pipelines</li><li>Metadata cleanup and central sample databases</li><li>Dashboards and portal prototypes</li></ul>
         </div>
         <div class="card">
-          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M8 14l2 2 4-4"/></svg></div>
-          <h3>Monthly review retainer</h3>
-          <p>Ongoing senior review of your team's analyses and models, plus hands-on omics work when you need it.</p>
-          <ul><li>RNA-seq, proteomics, metabolomics</li><li>Biomarker and diagnostic models</li><li>Grant data and methods sections</li></ul>
+          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="6" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="20" cy="18" r="2"/><path d="M6 7l4 3M18 7l-4 3M6 17l4-3M18 17l-4-3"/></svg></div>
+          <h3>Biomarker and ML models</h3>
+          <p>Predictive signatures built to survive validation, not just to produce a good-looking ROC curve.</p>
+          <ul><li>GLMs, XGBoost, centroid-correlation classifiers</li><li>Honest cross-validation, no leakage</li><li>Diagnostic and liquid-biopsy data</li></ul>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>AI-assisted analysis review and tooling</h3>
+          <p>An audit of AI-generated analyses before a board meeting, financing or filing, plus AI tools built with guardrails.</p>
+          <ul><li>Batch effects vs. biology, test choice</li><li>LLM-generated reports from your results</li><li>Agentic workflows with validation built in</li></ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="how" class="alt">
+  <section id="work" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Selected work</div>
+        <h2>What this looks like in practice</h2>
+        <p>Clients are anonymized.</p>
+      </div>
+      <div class="cases">
+        <div class="case">
+          <div class="tag">RNA liquid-biopsy diagnostics startup &middot; 2022 to present</div>
+          <h3>From scattered files to a patent-backed biomarker platform</h3>
+          <ul>
+            <li>Built a private AWS HealthOmics RNA-seq pipeline and kept it current with nf-core releases</li>
+            <li>Centralized patient and sample metadata into a single database and biomarker master tables</li>
+            <li>Developed predictive models (GLMs, XGBoost, centroid correlation) for neurological disease and cancer</li>
+            <li>Built an AI-enabled reporting tool that drafts patient reports from expression findings</li>
+          </ul>
+          <p class="outcome">Analysis supported two provisional patents, plus posters and publications I co-authored.</p>
+        </div>
+        <div class="case">
+          <div class="tag">Medical device company &middot; multi-omics</div>
+          <h3>Rescuing disorganized data into one coherent story</h3>
+          <ul>
+            <li>Cleaned and QC'd metadata across RNA-seq, proteomics and metabolomics datasets</li>
+            <li>RNA-seq with batch correction, pathway analysis and GSEA</li>
+            <li>Proteomics analysis with kinase activity prediction and investor-ready heatmaps</li>
+            <li>Built proof-of-concept dashboard and AI-assisted triage tools</li>
+          </ul>
+          <p class="outcome">Three independent data types told a consistent mechanism-of-action story.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow">How it works</div>
-        <h2>Start with one audit. Keep going if it's useful.</h2>
+        <h2>Start with one project. Keep going if it's useful.</h2>
       </div>
       <div class="steps">
         <div class="step">
@@ -193,13 +241,13 @@
           <span class="price">Free</span>
         </div>
         <div class="step">
-          <h3>Fixed-price audit</h3>
-          <p>I review the analysis behind a specific decision and deliver written findings and fixes. Scope and price agreed up front.</p>
+          <h3>Fixed-price first project</h3>
+          <p>A scoped analysis, data cleanup or audit of existing work, with a written deliverable. Scope and price agreed up front.</p>
           <span class="price">Fixed price, written scope</span>
         </div>
         <div class="step">
           <h3>Monthly retainer</h3>
-          <p>Ongoing review of your team's AI-assisted work, plus analysis and pipelines as needed, on a predictable monthly basis.</p>
+          <p>Your part-time bioinformatics lead: analysis, pipelines, data management and review, on a predictable monthly basis.</p>
           <span class="price">Monthly, written SOW</span>
         </div>
       </div>
@@ -207,13 +255,13 @@
     </div>
   </section>
 
-  <section id="about">
+  <section id="about" class="alt">
     <div class="wrap about">
       <img src="img/michael.jpg" alt="Michael Chimenti, PhD" width="480" height="536">
       <div>
         <div class="eyebrow">About</div>
         <h2>Michael S. Chimenti, PhD</h2>
-        <p>I'm a PhD biophysicist (Johns Hopkins) and have directed an academic bioinformatics core since 2019, where I also serve as Testing Director for a CAP/CLIA-accredited clinical NGS panel. Since 2022 I've helped biotech and diagnostics companies turn omics data into decisions, models and patents, and I now use AI tooling every day, so I know where it fails.</p>
+        <p>I'm a PhD biophysicist (Johns Hopkins) and since 2019 have built and led an academic computational biology team that supports about 10 peer-reviewed papers a year, with a mean impact factor around 6. I also serve as Testing Director for a CAP/CLIA-accredited clinical NGS panel. Since 2022 I've helped biotech and diagnostics companies turn omics data into decisions, models and patents, and I now use AI tooling every day, so I know where it fails.</p>
         <p class="creds">Published in <em>Science Advances</em>, <em>eLife</em> and <em>JCI Insight</em>. Based in Iowa City, working with clients remotely.</p>
         <p class="indep">Consulting is provided by Chimenti Consulting, LLC, independently of the University of Iowa.</p>
       </div>
@@ -222,7 +270,7 @@
 
   <section id="book" class="final">
     <div class="wrap">
-      <h2>About to stake a decision on AI-generated analysis?</h2>
+      <h2>Have omics data and no one to own it?</h2>
       <p>Book an intro call. Tell me your data type, sample count and timeline, and you'll leave with a clear next step.</p>
       <a class="btn light book" href="#book">Book an intro call</a>
       <small>Prefer email? <a href="mailto:michael.chimenti@gmail.com">michael.chimenti@gmail.com</a></small>
