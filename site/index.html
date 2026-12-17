@@ -82,6 +82,12 @@
   .case li{margin-bottom:6px}
   .case .outcome{font-size:.95rem;color:var(--navy);font-weight:600;border-top:1px solid var(--line);padding-top:12px;margin:0}
   @media (max-width:880px){.cases{grid-template-columns:1fr}}
+  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+  .quote{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 32px;position:relative}
+  .quote::before{content:"\201C";position:absolute;top:6px;left:18px;font-size:4rem;line-height:1;color:var(--teal);opacity:.25;font-family:Georgia,serif}
+  .quote blockquote{margin:0 0 18px;font-size:1.05rem;color:var(--ink)}
+  .quote figcaption{font-size:.92rem;color:var(--muted)}
+  .quote figcaption b{display:block;color:var(--navy)}
 
   /* how it works */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
@@ -228,7 +234,23 @@
     </div>
   </section>
 
-  <section id="how">
+  <section id="testimonials">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">What colleagues say</div>
+        <h2>Trusted by the people who depend on the results</h2>
+      </div>
+      <div class="quotes">
+        <!-- To add a testimonial, copy one <figure> block below. -->
+        <figure class="quote">
+          <blockquote>Michael&rsquo;s leadership has transformed the IIHG Bioinformatics Division into a dynamic, state of the art resource for researchers at the University of Iowa. His commitment to outstanding service, strategic vision for expanding bioinformatics capabilities, and ability to anticipate and meet the evolving research needs have made him an invaluable asset to the IIHG and the institution as a whole.</blockquote>
+          <figcaption><b>Benjamin Darbro, MD, PhD</b>Director, Shivanand R. Patil Cytogenetics and Molecular Laboratory</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="alt">
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow">How it works</div>
@@ -255,7 +277,7 @@
     </div>
   </section>
 
-  <section id="about" class="alt">
+  <section id="about">
     <div class="wrap about">
       <img src="img/michael.jpg" alt="Michael Chimenti, PhD" width="480" height="536">
       <div>
