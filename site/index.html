@@ -91,10 +91,16 @@
   .fit ul{margin:10px 0 0;padding-left:18px;color:var(--ink)}
   .fit li{margin-bottom:8px}
   @media (max-width:820px){.fit{grid-template-columns:1fr}}
-  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+  .quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  @media (max-width:820px){.quotes{grid-template-columns:1fr}.quote.featured{padding:30px 32px}}
   .quote{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 32px;position:relative}
   .quote::before{content:"\201C";position:absolute;top:6px;left:18px;font-size:4rem;line-height:1;color:var(--teal);opacity:.25;font-family:Georgia,serif}
   .quote blockquote{margin:0 0 18px;font-size:1.05rem;color:var(--ink)}
+  .quote blockquote p{margin:0 0 .8em}
+  .quote blockquote p:last-child{margin:0}
+  .quote.featured{grid-column:1/-1;padding:36px 40px}
+  .quote.featured blockquote{font-size:1.1rem;columns:2 340px;column-gap:40px}
+  .quote.featured blockquote p{break-inside:avoid}
   .quote figcaption{font-size:.92rem;color:var(--muted)}
   .quote figcaption b{display:block;color:var(--navy)}
 
@@ -250,6 +256,15 @@
       </div>
       <div class="quotes">
         <!-- To add a testimonial, copy one <figure> block below. -->
+        <figure class="quote featured">
+          <blockquote>
+            <p>I have worked with Michael for several years as a client of Chimenti Consulting, and he is one of the most capable bioinformaticians I have encountered in a long career in biotechnology.</p>
+            <p>His technical range is exceptional. He moves easily from raw sequencing data to genome annotation to statistical analysis, and he builds everything from primary sources so that each step can be checked and reproduced. What sets him apart, though, is his judgment. Michael questions a result before anyone builds on it. He looks for the confound, the artifact and the alternative explanation, and he tells you plainly what the data do and do not support.</p>
+            <p>He is also direct and efficient to work with. He asks for a well-defined problem, tells you when the question is not yet sharp enough, and then delivers work you can rely on. That candor has saved us time and kept us from mistakes.</p>
+            <p>Any company that needs bioinformatics done to the highest standard should hire Michael. I recommend him without reservation.</p>
+          </blockquote>
+          <figcaption><b>Howard Urnovitz</b>CEO, FBB Biomed, Inc.</figcaption>
+        </figure>
         <figure class="quote">
           <blockquote>Chimenti Consulting has been a great resource for problem-solving and consistently introducing new ideas. [Michael&rsquo;s] solutions have made our analytical processes more efficient and his recommendations helped advance our capabilities and improve existing workflows.</blockquote>
           <figcaption><b>Lindsey Kaschmitter</b>Research Data Scientist, FBB Biomed, Inc.</figcaption>
